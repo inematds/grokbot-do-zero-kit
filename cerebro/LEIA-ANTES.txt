@@ -1,0 +1,7 @@
+Linha para pôr na primeira mensagem de cada bot:
+
+Antes de trabalhar, leia o que precisar da pasta cérebro. Se ela disser uma coisa e a sua memória outra, vale a pasta. Você pode propor mudanças na pasta, mas não pode escrever nela sem a minha aprovação.
+
+Regra para criar em Configurações, na lista "perguntar sempre":
+
+Perguntar antes de criar, mudar ou apagar qualquer arquivo da pasta cérebro.
