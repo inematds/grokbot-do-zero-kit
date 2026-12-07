@@ -1,0 +1,6 @@
+Bot: o principal.
+Quando: segunda, quarta e sexta, às 7h30, horário de Brasília.
+Fontes: a planilha de pedidos e os e-mails da transportadora.
+Entrega: os pedidos pagos que ainda não foram postados, do mais antigo para o mais novo, com cidade e forma de envio.
+Sem perguntar: ler e listar.
+Se faltar dado: se a planilha não abrir, diga que não abriu e pare; nunca monte a lista de memória.
