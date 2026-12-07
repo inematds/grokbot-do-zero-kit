@@ -1,6 +1,0 @@
-Bot: o principal.
-Quando: sempre que chegar um e-mail no alias +notas, só de remetentes do domínio dos meus fornecedores.
-Fontes: o anexo do e-mail.
-Entrega: salve o PDF na pasta Notas do Drive e anote fornecedor, valor e vencimento na planilha de contas a pagar; me avise em uma linha.
-Sem perguntar: salvar e anotar; nunca pagar nem responder.
-Se faltar dado: se o e-mail não tiver anexo ou o valor não estiver claro, não anote nada e me avise.

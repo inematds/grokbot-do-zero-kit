@@ -1,0 +1,6 @@
+Bot: o principal.
+Quando: sempre que chegar um e-mail no alias +pedidos, só do domínio da plataforma da loja.
+Fontes: o e-mail de pedido novo.
+Entrega: uma linha nova na planilha de pedidos (número, peças, cidade, valor) e um aviso curto neste chat.
+Sem perguntar: anotar na planilha; nunca escrever para o cliente.
+Se faltar dado: se o e-mail não tiver o número do pedido, não anote e me avise.

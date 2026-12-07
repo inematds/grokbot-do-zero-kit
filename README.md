@@ -12,7 +12,7 @@ Curso: https://inematds.github.io/grokbot-do-zero/
 | 2 | `02-primeiro-encargo.txt` | o primeiro pedido, em 4 partes |
 | 3 | `03-entrevista.txt`, `03-regras.txt` | a entrevista do manual e as 3 regras |
 | 4 | `04-semana.txt` | o resumo da semana com @ para cada app |
-| 5 | `05-rotina-manha.txt`, `05-rotina-notas.txt` | duas rotinas: por horário e por e-mail |
+| 5 | `05-rotina-manha.txt`, `05-rotina-pedidos.txt` | duas rotinas: por horário e por e-mail |
 | 6 | `06-skill-trocas.md` | uma skill com as 6 partes |
 | 7 | `07-reuniao.txt` | antes, durante e depois de uma reunião |
 | 8 | `08-especialista.txt` | a primeira mensagem de um especialista |

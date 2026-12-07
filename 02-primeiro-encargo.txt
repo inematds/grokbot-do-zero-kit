@@ -1,4 +1,4 @@
-Quero: uma lista curta do que mudou desde ontem no meu e-mail e na minha agenda, com o que precisa de resposta minha no topo.
-De onde: meu e-mail e minha agenda.
-Limites: não responda, não apague e não marque nada como lido.
-Pergunte antes de: abrir qualquer anexo de remetente que você não conhece.
+Quero: uma tabela com os pedidos de troca e devolução que chegaram desde sexta: cliente, peça, tamanho e motivo.
+De onde: meu e-mail e a planilha de pedidos do site.
+Limites: não responda nenhum cliente e não mexa na planilha.
+Pergunte antes de: abrir qualquer link que um cliente tenha mandado.

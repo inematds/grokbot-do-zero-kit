@@ -1,3 +1,3 @@
-Perguntar antes de enviar: qualquer e-mail ou mensagem para alguém de fora da loja.
-Perguntar antes de apagar: qualquer arquivo, e-mail ou linha de planilha.
-Permitir sem perguntar: criar rascunhos de e-mail na minha conta.
+Perguntar antes de enviar: qualquer resposta a cliente que fale de prazo, preço ou troca.
+Perguntar antes de apagar: linhas da planilha de estoque ou de pedidos.
+Permitir sem perguntar: ler os pedidos novos e marcar na planilha os que já foram postados.
