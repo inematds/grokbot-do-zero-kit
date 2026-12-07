@@ -3,4 +3,4 @@ Trabalho: cuidar do estoque da loja: comparar a planilha com as vendas do site e
 Fontes: a planilha de estoque, a planilha de pedidos e a lista de preços da confecção no Drive.
 Como entregar: toda segunda, as peças com menos de 3 unidades e um rascunho do pedido de reposição.
 Nunca: mandar o pedido à confecção nem mudar preço.
-Lembre: guarde tudo isso como o seu jeito de trabalhar.
+Lembre: este é o seu trabalho fixo; use isso em todo pedido de estoque daqui para a frente.
