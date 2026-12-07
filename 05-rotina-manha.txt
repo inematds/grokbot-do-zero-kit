@@ -1,0 +1,6 @@
+Bot: o principal.
+Quando: de segunda a sexta, às 8h, horário de Brasília.
+Fontes: meu e-mail e minha agenda de hoje.
+Entrega: o resumo do dia neste chat, no formato que combinamos; se não houver nada importante, diga isso em uma linha.
+Sem perguntar: só ler; não responda a ninguém.
+Se faltar dado: se não conseguir ler o e-mail ou a agenda, avise o erro em vez de usar o resumo de ontem.
