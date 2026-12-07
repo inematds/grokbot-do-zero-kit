@@ -1,5 +1,5 @@
-Resultado: a proposta da liquidação de fim de estação, pronta para eu decidir na quarta.
-Passo 1: @Estoque, liste as peças paradas há mais de 60 dias, com a quantidade de cada uma.
-Passo 2: @Preço, proponha um desconto para cada peça sem passar da margem mínima que está na pasta cérebro.
-Passo 3: @Revisão, confira se algum desconto fura a margem ou repete peça, e liste só o que precisa da minha decisão.
-Fronteira: ninguém muda preço nem publica; respondam aqui no grupo.
+Resultado: a vitrine da semana, 8 peças com legenda pronta, para eu escolher até quinta.
+Passo 1: @Estoque, separe 8 peças com pelo menos 10 unidades, de cores diferentes.
+Passo 2: @Atendimento, para cada peça, traga a dúvida que as clientes mais perguntaram no último mês.
+Passo 3: @Vitrine, escreva uma legenda curta por peça que já responda essa dúvida.
+Fronteira: nenhuma legenda vai ao ar; eu escolho aqui no grupo.
