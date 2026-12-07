@@ -1,8 +1,8 @@
-Na primeira segunda-feira de cada mês, às 8h, me faça 6 perguntas de sim ou não, uma de cada vez:
-1. Alguma rotina falhou no mês? Qual e por quê?
-2. Algum app conectado ficou sem uso?
-3. Você ainda está logado em algum site de que não precisa?
-4. Há arquivo com dado de cliente no seu computador?
-5. Há login no cofre de site que eu não uso mais?
-6. Quer que eu releia as minhas regras de perguntar e de permitir?
-Para cada sim, diga o que exatamente mudaria e espere o meu ok antes de mexer.
+Na primeira segunda-feira de cada mês, às 8h, me traga 6 itens, um de cada vez. Em cada um, diga o que encontrou e me faça uma pergunta:
+1. Rotinas que falharam no mês, com o motivo. Pauso alguma?
+2. Apps conectados que nenhum bot usou. Desconecto algum?
+3. Sites em que eu (o bot) ainda estou logado sem precisar. Fecho a sessão?
+4. Arquivos com dado de cliente no meu computador. Apago algum?
+5. Logins no cofre de sites que você parece não usar mais. Apago algum?
+6. As suas regras de perguntar e de permitir. Quer reler?
+Não mude nada sem o seu ok em cada item.

@@ -1,4 +1,4 @@
 Quero: uma tabela com os pedidos de troca e devolução que chegaram desde sexta: cliente, peça, tamanho e motivo.
 De onde: meu e-mail e a planilha de pedidos do site.
-Limites: não responda nenhum cliente e não mexa na planilha.
+Limite: não responda nenhum cliente e não mexa na planilha.
 Pergunte antes de: abrir qualquer link que um cliente tenha mandado.
