@@ -1,0 +1,8 @@
+Na primeira segunda-feira de cada mês, às 8h, me traga 6 itens, um de cada vez. Em cada um, diga o que encontrou e me pergunte se deve mudar algo:
+1. As rotinas que falharam no mês, com o motivo.
+2. Os apps conectados que nenhum bot usou.
+3. Os sites em que você ainda está logado sem precisar.
+4. Os arquivos com dado de cliente no seu computador.
+5. Os logins no cofre de sites que eu não uso mais.
+6. As minhas regras de perguntar e de permitir, para eu reler.
+Não mude nada sem o meu ok em cada item.
