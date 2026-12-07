@@ -1,0 +1,8 @@
+Todo dia 1, às 9h, prepare a revisão do mês da minha equipe de bots, em 6 itens:
+1. Apps conectados: a lista, marcando os que ninguém usou no mês.
+2. Rotinas: as de cada bot, com as que falharam e o motivo.
+3. Regras: a lista de "perguntar sempre" e de "permitir sem perguntar".
+4. Cofre: os logins de sites, para eu ver quais ainda uso.
+5. Arquivos: os arquivos do seu computador que têm dado sensível.
+6. Sessões: os sites em que você ainda está logado.
+Só prepare a lista. Não desconecte, não apague e não feche nada: quem decide sou eu.
